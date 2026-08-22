@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #FFFDF9;
+  --color-brand-cream: #F8F2E8;
+  --color-brand-beige: #EFE4D4;
+  --color-brand-gold: #C58A25;
+  --color-brand-darkgold: #9C6419;
+  --color-brand-lightgold: #E6BA64;
+  --color-brand-text: #151515;
+  --color-brand-muted: #68625B;
+  --color-brand-border: #E9DDCE;
+  --color-brand-mystic: #171126;
+  --color-brand-purple: #3A2455;
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", "Bodoni Moda", Georgia, serif;
+  --font-display: "Lobster Two", "Playfair Display", cursive;
+  --font-cinzel: "Cinzel", "Cormorant Garamond", serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+
+  --shadow-luxury: 0 10px 30px -10px rgba(197, 138, 37, 0.12), 0 4px 15px -3px rgba(0, 0, 0, 0.03);
+  --shadow-luxury-hover: 0 20px 40px -15px rgba(197, 138, 37, 0.2), 0 8px 25px -5px rgba(0, 0, 0, 0.06);
+  --shadow-mystic: 0 20px 50px -10px rgba(23, 17, 38, 0.3);
+}
+
+body {
+  background-color: #FFFDF9;
+  color: #151515;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", "Cormorant Garamond", "Bodoni Moda", serif;
+  letter-spacing: -0.015em;
+}
+
+.font-serif {
+  font-family: "Playfair Display", "Cormorant Garamond", "Bodoni Moda", serif;
+}
+
+.font-display {
+  font-family: "Lobster Two", "Playfair Display", cursive;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F2E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #C58A25;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9C6419;
+}
+
+/* Gold Gradient Overlay */
+.gold-shimmer {
+  background: linear-gradient(135deg, #C58A25 0%, #E6BA64 50%, #9C6419 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(197, 138, 37, 0.2);
+}
