@@ -106,7 +106,6 @@ interface DailyTarotModalProps {
 export const DailyTarotModal: React.FC<DailyTarotModalProps> = ({ isOpen, onClose }) => {
   const navigate = useNavigate();
   const [selectedCard, setSelectedCard] = useState<CardData | null>(null);
-  const [isFlipped, setIsFlipped] = useState(false);
   const [shuffledCards, setShuffledCards] = useState<CardData[]>([]);
 
   const initializeDraw = () => {
@@ -114,7 +113,6 @@ export const DailyTarotModal: React.FC<DailyTarotModalProps> = ({ isOpen, onClos
     const shuffled = [...TAROT_CARDS].sort(() => Math.random() - 0.5).slice(0, 3);
     setShuffledCards(shuffled);
     setSelectedCard(null);
-    setIsFlipped(false);
   };
 
   React.useEffect(() => {
@@ -126,9 +124,6 @@ export const DailyTarotModal: React.FC<DailyTarotModalProps> = ({ isOpen, onClos
   const handleCardPick = (card: CardData) => {
     if (selectedCard) return;
     setSelectedCard(card);
-    setTimeout(() => {
-      setIsFlipped(true);
-    }, 150);
   };
 
   if (!isOpen) return null;

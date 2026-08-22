@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Sparkles, Compass, Calendar, ArrowRight, RotateCcw } from 'lucide-react';
+import { X, Sparkles, Compass, Calendar, RotateCcw } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 interface ZodiacCalculatorModalProps {
